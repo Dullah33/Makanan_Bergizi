@@ -22,6 +22,8 @@ public class PlateManager : MonoBehaviour
 {
     [Header("Visual Piring (Opsional)")]
     [SerializeField] private Transform plate3DPreviewRoot;
+    [SerializeField] private float plateSurfaceY = 0.025f;
+    [SerializeField] private float plateUsableRadius = 0.175f;
 
     private readonly List<PlateFoodEntry> selectedFoods = new List<PlateFoodEntry>();
     private readonly Dictionary<FoodData, GameObject> spawnedPlateVisuals = new Dictionary<FoodData, GameObject>();
@@ -40,8 +42,10 @@ public class PlateManager : MonoBehaviour
         else
         {
             selectedFoods.Add(new PlateFoodEntry(food, count));
-            SpawnPlateVisualIfConfigured(food, selectedFoods.Count - 1);
+            SpawnPlateVisualIfConfigured(food);
         }
+
+        ReflowPlateVisuals();
 
         if (AudioNarrationManager.HasInstance)
             AudioNarrationManager.Instance.PlayDropSFX();
@@ -63,6 +67,8 @@ public class PlateManager : MonoBehaviour
             DestroyPlateVisual(food);
         }
 
+        ReflowPlateVisuals();
+
         if (AudioNarrationManager.HasInstance)
             AudioNarrationManager.Instance.PlayClickSFX();
 
@@ -77,6 +83,7 @@ public class PlateManager : MonoBehaviour
         if (removed > 0)
         {
             DestroyPlateVisual(food);
+            ReflowPlateVisuals();
             if (AudioNarrationManager.HasInstance)
                 AudioNarrationManager.Instance.PlayClickSFX();
             OnPlateUpdated?.Invoke();
@@ -127,17 +134,131 @@ public class PlateManager : MonoBehaviour
         OnPlateUpdated?.Invoke();
     }
 
-    private void SpawnPlateVisualIfConfigured(FoodData food, int slotIndex)
+    private void SpawnPlateVisualIfConfigured(FoodData food)
     {
         if (plate3DPreviewRoot == null || food.foodPrefab == null) return;
         if (spawnedPlateVisuals.ContainsKey(food)) return;
 
         GameObject visual = Instantiate(food.foodPrefab, plate3DPreviewRoot);
-        float angle = (slotIndex % 8) * 45f * Mathf.Deg2Rad;
-        float radius = 0.08f;
-        visual.transform.localPosition = new Vector3(Mathf.Cos(angle) * radius, 0.01f, Mathf.Sin(angle) * radius);
-        visual.transform.localScale = Vector3.one * 0.75f;
+        visual.name = $"PlateVisual_{food.foodName}";
         spawnedPlateVisuals[food] = visual;
+    }
+
+    /// <summary>
+    /// Menata ulang posisi dan ukuran seluruh model 3D makanan di atas piring secara otomatis per kuadran
+    /// agar setiap aset pas, rapi, tidak tumpang tindih, dan menyesuaikan jumlah item di kuadrannya.
+    /// </summary>
+    private void ReflowPlateVisuals()
+    {
+        if (plate3DPreviewRoot == null || spawnedPlateVisuals.Count == 0) return;
+
+        FoodCategory[] categories =
+        {
+            FoodCategory.Karbohidrat,
+            FoodCategory.Sayuran,
+            FoodCategory.Protein,
+            FoodCategory.Buah
+        };
+
+        for (int c = 0; c < categories.Length; c++)
+        {
+            FoodCategory cat = categories[c];
+            List<PlateFoodEntry> catEntries = new List<PlateFoodEntry>();
+            for (int i = 0; i < selectedFoods.Count; i++)
+            {
+                PlateFoodEntry e = selectedFoods[i];
+                if (e != null && e.food != null && e.food.foodCategory == cat && spawnedPlateVisuals.ContainsKey(e.food))
+                    catEntries.Add(e);
+            }
+
+            int count = catEntries.Count;
+            if (count == 0) continue;
+
+            // Ukuran target tiap model menyesuaikan jumlah item dalam 1 kuadran agar selalu muat rapi
+            float targetFootprint;
+            if (count == 1) targetFootprint = plateUsableRadius * 0.72f;
+            else if (count == 2) targetFootprint = plateUsableRadius * 0.54f;
+            else if (count == 3) targetFootprint = plateUsableRadius * 0.45f;
+            else targetFootprint = plateUsableRadius * 0.38f;
+
+            Vector2 quadCenter = GetQuadrantCenter(cat);
+
+            for (int idx = 0; idx < count; idx++)
+            {
+                PlateFoodEntry entry = catEntries[idx];
+                GameObject visual = spawnedPlateVisuals[entry.food];
+                if (visual == null) continue;
+
+                float portionBoost = 1f + Mathf.Min(entry.portionCount - 1, 3) * 0.06f;
+                float desiredSize = targetFootprint * portionBoost;
+
+                Vector2 slotOffset = GetSlotOffsetInQuadrant(idx, count, plateUsableRadius * 0.24f);
+                Vector2 targetXZ = quadCenter + slotOffset;
+
+                // Clamp agar tidak pernah keluar dari area dalam piring
+                float maxAllowedR = plateUsableRadius - desiredSize * 0.35f;
+                if (targetXZ.magnitude > maxAllowedR && maxAllowedR > 0.02f)
+                    targetXZ = targetXZ.normalized * maxAllowedR;
+
+                FitVisualToSlot(visual, new Vector3(targetXZ.x, plateSurfaceY, targetXZ.y), desiredSize, idx);
+            }
+        }
+    }
+
+    private Vector2 GetQuadrantCenter(FoodCategory category)
+    {
+        float r = plateUsableRadius * 0.50f;
+        switch (category)
+        {
+            case FoodCategory.Karbohidrat: return new Vector2(-r, -r); // Kiri-Bawah
+            case FoodCategory.Sayuran:     return new Vector2(-r,  r); // Kiri-Atas
+            case FoodCategory.Protein:     return new Vector2( r, -r); // Kanan-Bawah
+            case FoodCategory.Buah:
+            default:                       return new Vector2( r,  r); // Kanan-Atas
+        }
+    }
+
+    private static Vector2 GetSlotOffsetInQuadrant(int index, int total, float spread)
+    {
+        if (total <= 1) return Vector2.zero;
+        if (total == 2)
+            return index == 0 ? new Vector2(-spread * 0.75f, spread * 0.25f) : new Vector2(spread * 0.75f, -spread * 0.25f);
+
+        float angle = (index / (float)total) * Mathf.PI * 2f + 0.5f;
+        return new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * spread;
+    }
+
+    private void FitVisualToSlot(GameObject visual, Vector3 localSlotPos, float targetMaxDim, int index)
+    {
+        Transform t = visual.transform;
+        t.localPosition = Vector3.zero;
+        t.localRotation = Quaternion.Euler(0f, (index * 30f) % 360f, 0f);
+        t.localScale = Vector3.one;
+
+        Renderer[] renderers = visual.GetComponentsInChildren<Renderer>(true);
+        if (renderers.Length == 0)
+        {
+            t.localPosition = localSlotPos;
+            return;
+        }
+
+        Bounds b = renderers[0].bounds;
+        for (int i = 1; i < renderers.Length; i++)
+            b.Encapsulate(renderers[i].bounds);
+
+        float maxDim = Mathf.Max(b.size.x, Mathf.Max(b.size.y, b.size.z));
+        float scaleFactor = maxDim > 0.0001f ? (targetMaxDim / maxDim) : 1f;
+        scaleFactor = Mathf.Clamp(scaleFactor, 0.15f, 3.0f);
+        t.localScale = Vector3.one * scaleFactor;
+
+        // Hitung ulang bounds setelah skalasi agar bagian bawah tepat menempel di permukaan piring
+        b = renderers[0].bounds;
+        for (int i = 1; i < renderers.Length; i++)
+            b.Encapsulate(renderers[i].bounds);
+
+        Vector3 desiredWorldPos = plate3DPreviewRoot.TransformPoint(localSlotPos);
+        Vector3 bottomCenterWorld = new Vector3(b.center.x, b.min.y, b.center.z);
+        t.position += (desiredWorldPos - bottomCenterWorld);
     }
 
     private void DestroyPlateVisual(FoodData food)

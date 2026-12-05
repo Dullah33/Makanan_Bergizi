@@ -33,6 +33,16 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private TMP_Text tabPilarGiziLabel;
     [SerializeField] private TMP_Text tabStuntingAkgLabel;
 
+    [Header("Narasi Audio Panduan & Info Gizi")]
+    [SerializeField] private UnityEngine.UI.Button playGuideAudioButton;
+    [SerializeField] private TMP_Text playGuideAudioLabel;
+    [SerializeField] private AudioClip guideCaraPakaiClip;
+    [SerializeField] private AudioClip guidePilarGiziClip;
+    [SerializeField] private AudioClip guideStuntingAkgClip;
+
+    private int activeGuideTabIndex = 0;
+    private bool wasGuideNarrationPlaying;
+
     private static readonly Color ActiveTabBg = new Color(0.118f, 0.494f, 0.282f, 1f);
     private static readonly Color InactiveTabBg = new Color(0.89f, 0.93f, 0.90f, 1f);
     private static readonly Color ActiveTabText = Color.white;
@@ -47,6 +57,17 @@ public class MainMenuController : MonoBehaviour
     {
         if (exitConfirmDialog != null) exitConfirmDialog.SetActive(false);
         if (guideOverlayPanel != null) guideOverlayPanel.SetActive(false);
+        UpdateGuideAudioButtonState();
+    }
+
+    private void Update()
+    {
+        bool playing = AudioNarrationManager.HasInstance && AudioNarrationManager.Instance.IsNarrationPlaying;
+        if (playing != wasGuideNarrationPlaying)
+        {
+            wasGuideNarrationPlaying = playing;
+            UpdateGuideAudioButtonState();
+        }
     }
 
     private void RegisterListeners()
@@ -110,6 +131,12 @@ public class MainMenuController : MonoBehaviour
             tabStuntingAkgButton.onClick.RemoveAllListeners();
             tabStuntingAkgButton.onClick.AddListener(() => SelectGuideTab(2));
         }
+
+        if (playGuideAudioButton != null)
+        {
+            playGuideAudioButton.onClick.RemoveAllListeners();
+            playGuideAudioButton.onClick.AddListener(OnClickPlayGuideAudio);
+        }
     }
 
     public void OnClickStartAR()
@@ -130,13 +157,14 @@ public class MainMenuController : MonoBehaviour
         if (guideOverlayPanel != null)
         {
             guideOverlayPanel.SetActive(true);
-            SelectGuideTab(0);
+            SelectGuideTabInternal(0, playSfx: false);
         }
     }
 
     public void OnClickCloseGuide()
     {
         PlayClick();
+        StopGuideNarration();
         if (guideOverlayPanel != null)
             guideOverlayPanel.SetActive(false);
     }
@@ -163,7 +191,15 @@ public class MainMenuController : MonoBehaviour
 
     public void SelectGuideTab(int tabIndex)
     {
-        PlayClick();
+        SelectGuideTabInternal(tabIndex, playSfx: true);
+    }
+
+    private void SelectGuideTabInternal(int tabIndex, bool playSfx)
+    {
+        if (playSfx) PlayClick();
+        StopGuideNarration();
+        activeGuideTabIndex = tabIndex;
+
         if (contentCaraPakai != null) contentCaraPakai.SetActive(tabIndex == 0);
         if (contentPilarGizi != null) contentPilarGizi.SetActive(tabIndex == 1);
         if (contentStuntingAkg != null) contentStuntingAkg.SetActive(tabIndex == 2);
@@ -171,6 +207,58 @@ public class MainMenuController : MonoBehaviour
         SetTabVisual(tabCaraPakaiButton, tabCaraPakaiLabel, tabIndex == 0);
         SetTabVisual(tabPilarGiziButton, tabPilarGiziLabel, tabIndex == 1);
         SetTabVisual(tabStuntingAkgButton, tabStuntingAkgLabel, tabIndex == 2);
+        UpdateGuideAudioButtonState();
+    }
+
+    public void OnClickPlayGuideAudio()
+    {
+        PlayClick();
+        AudioClip clip = GetActiveGuideClip();
+        if (clip == null) return;
+
+        AudioNarrationManager audioMgr = AudioNarrationManager.Instance;
+        if (audioMgr.IsNarrationPlaying)
+            audioMgr.StopNarration();
+        else
+            audioMgr.PlayNarration(clip);
+
+        UpdateGuideAudioButtonState();
+    }
+
+    private AudioClip GetActiveGuideClip()
+    {
+        switch (activeGuideTabIndex)
+        {
+            case 0: return guideCaraPakaiClip;
+            case 1: return guidePilarGiziClip;
+            case 2: return guideStuntingAkgClip;
+            default: return guideCaraPakaiClip;
+        }
+    }
+
+    private void StopGuideNarration()
+    {
+        if (AudioNarrationManager.HasInstance)
+            AudioNarrationManager.Instance.StopNarration();
+        UpdateGuideAudioButtonState();
+    }
+
+    private void UpdateGuideAudioButtonState()
+    {
+        AudioClip clip = GetActiveGuideClip();
+        bool hasClip = clip != null;
+        bool isPlaying = AudioNarrationManager.HasInstance && AudioNarrationManager.Instance.IsNarrationPlaying;
+
+        if (playGuideAudioButton != null)
+            playGuideAudioButton.interactable = hasClip;
+
+        if (playGuideAudioLabel != null)
+        {
+            if (!hasClip)
+                playGuideAudioLabel.text = "NARASI BELUM TERSEDIA";
+            else
+                playGuideAudioLabel.text = isPlaying ? "HENTIKAN NARASI" : "PUTAR NARASI";
+        }
     }
 
     private void SetTabVisual(UnityEngine.UI.Button button, TMP_Text label, bool isActive)

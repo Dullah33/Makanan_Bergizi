@@ -33,8 +33,10 @@ public class ARInfoManager : MonoBehaviour
     [SerializeField] private AudioSource localNarrationSource;
 
     private readonly List<UnityEngine.UI.Image> dotImages = new List<UnityEngine.UI.Image>();
+    private readonly List<ARCardInfo> trackedCards = new List<ARCardInfo>();
     private ARCardInfo currentCard;
     private AudioClip activeNarrationClip;
+    private bool wasNarrationPlaying;
 
     private static readonly Color DotActiveColor = new Color(0.118f, 0.494f, 0.282f, 1f);
     private static readonly Color DotInactiveColor = new Color(0.75f, 0.80f, 0.77f, 1f);
@@ -74,9 +76,21 @@ public class ARInfoManager : MonoBehaviour
             scanGuideText.text = "Arahkan Kamera ke Kartu / Poster Marker";
     }
 
+    private void Update()
+    {
+        bool playing = IsAnyNarrationPlaying();
+        if (playing != wasNarrationPlaying)
+        {
+            wasNarrationPlaying = playing;
+            UpdateAudioButtonState();
+        }
+    }
+
     public void ShowCardInfo(ARCardInfo card)
     {
         if (card == null) return;
+        trackedCards.Remove(card);
+        trackedCards.Add(card);
         currentCard = card;
 
         if (scanGuideOverlay != null) scanGuideOverlay.SetActive(false);
@@ -134,11 +148,27 @@ public class ARInfoManager : MonoBehaviour
 
     public void HideCardInfo(ARCardInfo card)
     {
+        trackedCards.Remove(card);
         if (currentCard != card) return;
+
+        // Jika masih ada kartu lain yang terdeteksi, alihkan HUD ke kartu tersebut
+        for (int i = trackedCards.Count - 1; i >= 0; i--)
+        {
+            ARCardInfo fallback = trackedCards[i];
+            if (fallback != null && fallback.IsTracked)
+            {
+                ShowCardInfo(fallback);
+                if (fallback.FoodCarousel != null)
+                    fallback.FoodCarousel.RefreshCurrentSlide();
+                return;
+            }
+            trackedCards.RemoveAt(i);
+        }
 
         currentCard = null;
         activeNarrationClip = null;
         StopActiveAudio();
+        ClearDots();
 
         if (infoPanel != null) infoPanel.SetActive(false);
         if (scanGuideOverlay != null) scanGuideOverlay.SetActive(true);
@@ -168,6 +198,15 @@ public class ARInfoManager : MonoBehaviour
                 localNarrationSource.Play();
             }
         }
+
+        UpdateAudioButtonState();
+    }
+
+    private bool IsAnyNarrationPlaying()
+    {
+        if (AudioNarrationManager.HasInstance && AudioNarrationManager.Instance.IsNarrationPlaying)
+            return true;
+        return localNarrationSource != null && localNarrationSource.isPlaying;
     }
 
     private void StopActiveAudio()
@@ -177,6 +216,8 @@ public class ARInfoManager : MonoBehaviour
 
         if (localNarrationSource != null && localNarrationSource.isPlaying)
             localNarrationSource.Stop();
+
+        UpdateAudioButtonState();
     }
 
     private void UpdateAudioButtonState()
@@ -185,7 +226,12 @@ public class ARInfoManager : MonoBehaviour
         if (playAudioButton != null)
             playAudioButton.interactable = hasClip;
         if (playAudioButtonLabel != null)
-            playAudioButtonLabel.text = hasClip ? "PUTAR NARASI" : "NARASI (SIAPKAN AUDIO)";
+        {
+            if (!hasClip)
+                playAudioButtonLabel.text = "NARASI (SIAPKAN AUDIO)";
+            else
+                playAudioButtonLabel.text = IsAnyNarrationPlaying() ? "HENTIKAN NARASI" : "PUTAR NARASI";
+        }
     }
 
     private void OnClickPrevSlide()

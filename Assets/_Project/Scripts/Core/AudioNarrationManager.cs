@@ -15,7 +15,7 @@ public class AudioNarrationManager : MonoBehaviour
         {
             if (instance == null)
             {
-                instance = FindFirstObjectByType<AudioNarrationManager>();
+                instance = FindAnyObjectByType<AudioNarrationManager>();
                 if (instance == null)
                 {
                     GameObject go = new GameObject(nameof(AudioNarrationManager));

@@ -293,7 +293,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -430,7 +430,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -575,7 +575,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -902,7 +902,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1284,7 +1284,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1619,7 +1619,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1706,20 +1706,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<b><size=34><color=#1E7E48>1. Fitur Scan AR Edukasi Gizi</color></size></b>\n\n\u2022
-    Siapkan media cetak: <b>1 Poster Isi Piringku</b> dan <b>3 Kartu Kelompok Makanan</b>
-    (Karbohidrat, Protein, Sayur & Buah).\n\u2022 Tekan tombol <b>MULAI SCAN AR</b>
-    di Menu Utama dan izinkan akses kamera.\n\u2022 Arahkan kamera smartphone ke
-    Poster atau Kartu Marker hingga model 3D makanan muncul di layar.\n\u2022 Gunakan
-    <b>1 jari</b> untuk memutar objek 3D, dan <b>2 jari (pinch)</b> untuk memperbesar/memperkecil.\n\u2022
-    Tekan tombol <b>< / ></b> untuk menggeser variasi contoh pangan pada kartu dan
-    tombol audio untuk mendengar narasi.\n\n<b><size=34><color=#D97706>2. Fitur Kuis
-    Susun Piringmu</color></size></b>\n\n\u2022 Pilih kategori sasaran: <b>Ibu Hamil</b>
-    (Trimester 1\u20133) atau <b>Balita</b> (usia 6\u201359 bulan).\n\u2022 Seret
-    (<i>drag-and-drop</i>) atau ketuk (<i>tap</i>) bahan makanan dari daftar ke area
-    piring.\n\u2022 Sesuaikan jumlah porsi dengan tombol <b>(+)</b> atau <b>(-)</b>
-    sesuai takaran saji.\n\u2022 Tekan <b>SELESAI</b> untuk melihat skor gizi (0\u2013100),
-    status kecukupan energi/protein/zat besi/kalsium, dan saran perbaikan menu."
+  m_text: "<b><size=34><color=#1E7E48>1. Fitur Scan AR Edukasi Gizi</color></size></b>\n\n\u2022 Siapkan media cetak: <b>1 Poster Isi Piringku</b> dan <b>3 Kartu Kelompok Makanan</b> (Karbohidrat, Protein, Sayur & Buah).\n\u2022 Tekan tombol <b>MULAI SCAN AR</b> di Menu Utama dan izinkan akses kamera.\n\u2022 Arahkan kamera smartphone ke Poster atau Kartu Marker hingga model 3D makanan muncul di layar.\n\u2022 Gunakan <b>1 jari</b> untuk memutar objek 3D, dan <b>2 jari (pinch)</b> untuk memperbesar/memperkecil.\n\u2022 Tekan tombol <b>< / ></b> untuk menggeser variasi contoh pangan pada kartu dan tombol audio untuk mendengar narasi.\n\n<b><size=34><color=#D97706>2. Fitur Kuis Susun Piringmu</color></size></b>\n\n\u2022 Pilih kategori sasaran: <b>Ibu Hamil</b> (Trimester 1\u20133) atau <b>Balita</b> (usia 6\u201359 bulan).\n\u2022 Seret (<i>drag-and-drop</i>) atau ketuk (<i>tap</i>) bahan makanan dari daftar ke area piring.\n\u2022 Sesuaikan jumlah porsi dengan tombol <b>(+)</b> atau <b>(-)</b> sesuai takaran saji.\n\u2022 Tekan <b>SELESAI</b> untuk melihat skor gizi (0\u2013100), status kecukupan energi/protein/zat besi/kalsium, dan saran perbaikan menu."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1769,7 +1756,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1955,7 +1942,7 @@ RectTransform:
   - {fileID: 1479174350}
   m_Father: {fileID: 1174042036}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.04, y: 0.04}
+  m_AnchorMin: {x: 0.04, y: 0.13}
   m_AnchorMax: {x: 0.96, y: 0.81}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
@@ -2055,8 +2042,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<color=#B45309>1/3 Karbo</color> \u2022 <color=#15803D>1/3 Sayur</color>
-    \u2022 <color=#B91C1C>1/6 Protein</color> \u2022 <color=#0369A1>1/6 Buah</color>"
+  m_text: "<color=#B45309>1/3 Karbo</color> \u2022 <color=#15803D>1/3 Sayur</color> \u2022 <color=#B91C1C>1/6 Protein</color> \u2022 <color=#0369A1>1/6 Buah</color>"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2106,7 +2092,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2444,7 +2430,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2919,6 +2905,127 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &727531564
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 727531565}
+  - component: {fileID: 727531567}
+  - component: {fileID: 727531566}
+  - component: {fileID: 727531568}
+  m_Layer: 0
+  m_Name: Btn_AudioPanduan
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &727531565
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727531564}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2025472598}
+  m_Father: {fileID: 1174042036}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.04, y: 0.03}
+  m_AnchorMax: {x: 0.96, y: 0.11}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &727531566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727531564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.06, g: 0.46, b: 0.43, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 590364c679f321246b933025ea7848b0, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &727531567
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727531564}
+  m_CullTransparentMesh: 1
+--- !u!114 &727531568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727531564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 727531566}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &742063843
 GameObject:
   m_ObjectHideFlags: 0
@@ -3155,7 +3262,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3530,7 +3637,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3783,29 +3890,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<b><size=34><color=#B91C1C>Mengenal Stunting & 1000 Hari Pertama Kehidupan</color></size></b>\n\n<b>Stunting</b>
-    adalah gangguan pertumbuhan dan perkembangan anak akibat kekurangan gizi kronis
-    dan infeksi berulang, ditandai panjang/tinggi badan berada di bawah standar usia.
-    Pencegahan paling efektif dilakukan pada <b>1000 Hari Pertama Kehidupan (HPK)</b>:
-    sejak masa kehamilan (270 hari) hingga anak berusia 2 tahun (730 hari), terutama
-    melalui asupan <b>protein hewani, zat besi, dan kalsium</b> yang cukup.\n\n<b><size=32><color=#1E7E48>Tabel
-    Target Gizi 1x Makan Utama (AKG Permenkes No. 28/2019)</color></size></b>\n<i>(Kalibrasi
-    \xB130\u201335% kebutuhan harian per 1 kali makan utama)</i>\n\n<b>\u2022 Balita
-    6\u20138 Bulan (MPASI Lumat):</b>\n  Energi 100\u2013150 kkal | Protein \u2265
-    5 g | Fe \u2265 2.5 mg | Ca \u2265 60 mg\n<b>\u2022 Balita 9\u201311 Bulan (MPASI
-    Cincang Halus):</b>\n  Energi 150\u2013200 kkal | Protein \u2265 7 g | Fe \u2265
-    3.0 mg | Ca \u2265 80 mg\n<b>\u2022 Balita 12\u201323 Bulan (Makanan Keluarga
-    Bertahap):</b>\n  Energi 250\u2013350 kkal | Protein \u2265 10 g | Fe \u2265
-    3.5 mg | Ca \u2265 120 mg\n<b>\u2022 Balita 24\u201359 Bulan (Menu Keluarga Seimbang):</b>\n 
-    Energi 350\u2013450 kkal | Protein \u2265 12 g | Fe \u2265 4.0 mg | Ca \u2265
-    150 mg\n<b>\u2022 Ibu Hamil Trimester 1:</b>\n  Energi 550\u2013650 kkal | Protein
-    \u2265 20 g | Fe \u2265 6.0 mg | Ca \u2265 250 mg\n<b>\u2022 Ibu Hamil Trimester
-    2 & 3:</b>\n  Energi 650\u2013750 kkal | Protein \u2265 25 g | Fe \u2265 9.0
-    mg | Ca \u2265 300 mg\n\n<b><color=#B91C1C>Disclaimer Medis Penting:</color></b>\nAplikasi
-    ini merupakan <b>media edukasi komposisi menu</b>, bukan alat diagnosis medis
-    maupun jaminan pencegahan stunting. Kebutuhan gizi anak yang sudah terindikasi
-    stunting atau memiliki kondisi medis khusus <b>wajib dikonsultasikan langsung
-    ke dokter, bidan, atau ahli gizi di Puskesmas/Posyandu</b>."
+  m_text: "<b><size=34><color=#B91C1C>Mengenal Stunting & 1000 Hari Pertama Kehidupan</color></size></b>\n\n<b>Stunting</b> adalah gangguan pertumbuhan dan perkembangan anak akibat kekurangan gizi kronis dan infeksi berulang, ditandai panjang/tinggi badan berada di bawah standar usia. Pencegahan paling efektif dilakukan pada <b>1000 Hari Pertama Kehidupan (HPK)</b>: sejak masa kehamilan (270 hari) hingga anak berusia 2 tahun (730 hari), terutama melalui asupan <b>protein hewani, zat besi, dan kalsium</b> yang cukup.\n\n<b><size=32><color=#1E7E48>Tabel Target Gizi 1x Makan Utama (AKG Permenkes No. 28/2019)</color></size></b>\n<i>(Kalibrasi \xB130\u201335% kebutuhan harian per 1 kali makan utama)</i>\n\n<b>\u2022 Balita 6\u20138 Bulan (MPASI Lumat):</b>\n  Energi 100\u2013150 kkal | Protein \u2265 5 g | Fe \u2265 2.5 mg | Ca \u2265 60 mg\n<b>\u2022 Balita 9\u201311 Bulan (MPASI Cincang Halus):</b>\n  Energi 150\u2013200 kkal | Protein \u2265 7 g | Fe \u2265 3.0 mg | Ca \u2265 80 mg\n<b>\u2022 Balita 12\u201323 Bulan (Makanan Keluarga Bertahap):</b>\n  Energi 250\u2013350 kkal | Protein \u2265 10 g | Fe \u2265 3.5 mg | Ca \u2265 120 mg\n<b>\u2022 Balita 24\u201359 Bulan (Menu Keluarga Seimbang):</b>\n  Energi 350\u2013450 kkal | Protein \u2265 12 g | Fe \u2265 4.0 mg | Ca \u2265 150 mg\n<b>\u2022 Ibu Hamil Trimester 1:</b>\n  Energi 550\u2013650 kkal | Protein \u2265 20 g | Fe \u2265 6.0 mg | Ca \u2265 250 mg\n<b>\u2022 Ibu Hamil Trimester 2 & 3:</b>\n  Energi 650\u2013750 kkal | Protein \u2265 25 g | Fe \u2265 9.0 mg | Ca \u2265 300 mg\n\n<b><color=#B91C1C>Disclaimer Medis Penting:</color></b>\nAplikasi ini merupakan <b>media edukasi komposisi menu</b>, bukan alat diagnosis medis maupun jaminan pencegahan stunting. Kebutuhan gizi anak yang sudah terindikasi stunting atau memiliki kondisi medis khusus <b>wajib dikonsultasikan langsung ke dokter, bidan, atau ahli gizi di Puskesmas/Posyandu</b>."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3855,7 +3940,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3935,6 +4020,11 @@ MonoBehaviour:
   tabCaraPakaiLabel: {fileID: 73271137}
   tabPilarGiziLabel: {fileID: 761790531}
   tabStuntingAkgLabel: {fileID: 1628475917}
+  playGuideAudioButton: {fileID: 727531568}
+  playGuideAudioLabel: {fileID: 2025472596}
+  guideCaraPakaiClip: {fileID: 8300000, guid: 101d223242e8f5e41880cbe9b6c7db8d, type: 3}
+  guidePilarGiziClip: {fileID: 8300000, guid: 8cc4f0acb06b7b042bcf63725bfb3c23, type: 3}
+  guideStuntingAkgClip: {fileID: 8300000, guid: 21f14dbce9524fb4c86421cddbc955a3, type: 3}
 --- !u!114 &1089048430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4020,6 +4110,39 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &1116706041
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1116706042}
+  m_Layer: 0
+  m_Name: Plate3DPreviewRig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1116706042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116706041}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -50, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1971021957}
+  - {fileID: 1598588944}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1144934347
 GameObject:
   m_ObjectHideFlags: 0
@@ -4175,6 +4298,7 @@ RectTransform:
   - {fileID: 370587865}
   - {fileID: 2132333961}
   - {fileID: 401984282}
+  - {fileID: 727531565}
   m_Father: {fileID: 1972234400}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.03, y: 0.03}
@@ -4277,21 +4401,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<b><size=34><color=#1E7E48>4 Pilar Gizi Seimbang (Kemenkes RI)</color></size></b>\n\n<b>1.
-    Mengonsumsi Aneka Ragam Pangan</b>\nTidak ada satu pun bahan pangan yang mengandung
-    semua zat gizi lengkap. Kombinasikan makanan pokok, lauk pauk, sayuran, dan buah
-    setiap kali makan.\n\n<b>2. Membiasakan Perilaku Hidup Bersih dan Sehat (PHBS)</b>\nCuci
-    tangan pakai sabun sebelum menyiapkan makanan dan sebelum makan, serta pastikan
-    air dan bahan makanan diolah higienis untuk mencegah infeksi penyebab stunting.\n\n<b>3.
-    Melakukan Aktivitas Fisik</b>\nMenjaga kebugaran tubuh dan keseimbangan antara
-    energi yang masuk dan keluar.\n\n<b>4. Memantau Berat Badan Secara Teratur</b>\nPantau
-    pertumbuhan balita setiap bulan di Posyandu (KMS/Buku KIA) dan pantau kenaikan
-    berat badan ibu hamil secara berkala.\n\n<b><size=32><color=#0F766E>Komposisi
-    Porsi \"Isi Piringku\" Sekali Makan:</color></size></b>\n\u2022 <b>1/3 Piring:</b>
-    Makanan Pokok (Karbohidrat: nasi, jagung, kentang, ubi, roti)\n\u2022 <b>1/3
-    Piring:</b> Sayuran (bayam, wortel, brokoli, tomat, kubis)\n\u2022 <b>1/6 Piring:</b>
-    Lauk Pauk (Protein hewani & nabati: ikan, telur, ayam, tempe, tahu)\n\u2022 <b>1/6
-    Piring:</b> Buah-buahan (pisang, pepaya, jeruk, apel, alpukat)"
+  m_text: "<b><size=34><color=#1E7E48>4 Pilar Gizi Seimbang (Kemenkes RI)</color></size></b>\n\n<b>1. Mengonsumsi Aneka Ragam Pangan</b>\nTidak ada satu pun bahan pangan yang mengandung semua zat gizi lengkap. Kombinasikan makanan pokok, lauk pauk, sayuran, dan buah setiap kali makan.\n\n<b>2. Membiasakan Perilaku Hidup Bersih dan Sehat (PHBS)</b>\nCuci tangan pakai sabun sebelum menyiapkan makanan dan sebelum makan, serta pastikan air dan bahan makanan diolah higienis untuk mencegah infeksi penyebab stunting.\n\n<b>3. Melakukan Aktivitas Fisik</b>\nMenjaga kebugaran tubuh dan keseimbangan antara energi yang masuk dan keluar.\n\n<b>4. Memantau Berat Badan Secara Teratur</b>\nPantau pertumbuhan balita setiap bulan di Posyandu (KMS/Buku KIA) dan pantau kenaikan berat badan ibu hamil secara berkala.\n\n<b><size=32><color=#0F766E>Komposisi Porsi \"Isi Piringku\" Sekali Makan:</color></size></b>\n\u2022 <b>1/3 Piring:</b> Makanan Pokok (Karbohidrat: nasi, jagung, kentang, ubi, roti)\n\u2022 <b>1/3 Piring:</b> Sayuran (bayam, wortel, brokoli, tomat, kubis)\n\u2022 <b>1/6 Piring:</b> Lauk Pauk (Protein hewani & nabati: ikan, telur, ayam, tempe, tahu)\n\u2022 <b>1/6 Piring:</b> Buah-buahan (pisang, pepaya, jeruk, apel, alpukat)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4341,7 +4451,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4558,7 +4668,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4792,6 +4902,93 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1592334019}
   m_CullTransparentMesh: 1
+--- !u!1001 &1598588943
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1116706042}
+    m_Modifications:
+    - target: {fileID: 2698701803534160801, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3731655564060594491, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_Name
+      value: Model3D_PiringMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3731655564060594491, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1598588946}
+  m_SourcePrefab: {fileID: 100100000, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+--- !u!4 &1598588944 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+  m_PrefabInstance: {fileID: 1598588943}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1598588945 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3731655564060594491, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+  m_PrefabInstance: {fileID: 1598588943}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1598588946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598588945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d9e7f7511629ff4da740298b55e4349, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuPlate3DPreview
+  rotationSpeed: 22
 --- !u!1 &1627839100
 GameObject:
   m_ObjectHideFlags: 0
@@ -4899,7 +5096,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5017,7 +5214,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5252,7 +5449,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5663,7 +5860,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5922,8 +6119,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Kenali porsi makan seimbang Ibu Hamil & Balita
 
-    dengan Scan Kartu
-    AR dan Kuis Susun Piring Sehat'
+    dengan Scan Kartu AR dan Kuis Susun Piring Sehat'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5973,7 +6169,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6003,6 +6199,134 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1917839823}
   m_CullTransparentMesh: 1
+--- !u!1 &1971021956
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1971021957}
+  - component: {fileID: 1971021959}
+  - component: {fileID: 1971021958}
+  m_Layer: 0
+  m_Name: PlatePreviewCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1971021957
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1971021956}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.4375273, y: -0, z: -0, w: 0.89920515}
+  m_LocalPosition: {x: 0, y: 1.0919418, z: -0.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1116706042}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1971021958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1971021956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!20 &1971021959
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1971021956}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 1, g: 1, b: 1, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.1
+  far clip plane: 20
+  field of view: 30
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: -5
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 8400000, guid: 3d6057a39acd0be4baf262ab8e5c1b2f, type: 2}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
 --- !u!1 &1972234399
 GameObject:
   m_ObjectHideFlags: 0
@@ -6089,7 +6413,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1984885452}
   - component: {fileID: 1984885454}
-  - component: {fileID: 1984885453}
+  - component: {fileID: 1984885456}
+  - component: {fileID: 1984885455}
   m_Layer: 0
   m_Name: PlateIllustration
   m_TagString: Untagged
@@ -6111,41 +6436,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 329333897}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.15, y: 0.16}
-  m_AnchorMax: {x: 0.85, y: 0.94}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1984885453
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1984885451}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 550159caff83b644a88dc2cabfe815ec, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 1
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!222 &1984885454
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6154,6 +6449,184 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1984885451}
   m_CullTransparentMesh: 1
+--- !u!114 &1984885455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984885451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86710e43de46f6f4bac7c8e50813a599, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
+  m_AspectMode: 3
+  m_AspectRatio: 1
+--- !u!114 &1984885456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984885451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1344c3c82d62a2a41a3576d8abb8e3ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RawImage
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Texture: {fileID: 8400000, guid: 3d6057a39acd0be4baf262ab8e5c1b2f, type: 2}
+  m_UVRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+--- !u!1 &2025472595
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2025472598}
+  - component: {fileID: 2025472597}
+  - component: {fileID: 2025472596}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2025472596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2025472595}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: PUTAR NARASI
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 18
+  m_fontSizeMax: 30
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2025472597
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2025472595}
+  m_CullTransparentMesh: 1
+--- !u!224 &2025472598
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2025472595}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 727531565}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -32, y: -12}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2087633956
 GameObject:
   m_ObjectHideFlags: 0
@@ -6261,7 +6734,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6398,7 +6871,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6711,3 +7184,4 @@ SceneRoots:
   - {fileID: 772327416}
   - {fileID: 2121386976}
   - {fileID: 1089048433}
+  - {fileID: 1116706042}

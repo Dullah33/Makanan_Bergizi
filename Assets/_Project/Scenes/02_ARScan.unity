@@ -307,7 +307,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -350,6 +350,7 @@ GameObject:
   - component: {fileID: 149753257}
   - component: {fileID: 149753256}
   - component: {fileID: 149753255}
+  - component: {fileID: 149753260}
   m_Layer: 0
   m_Name: ARCamera
   m_TagString: MainCamera
@@ -454,10 +455,53 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.35, z: -0.35}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 180649863}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &149753260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 149753254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &180649862
 GameObject:
   m_ObjectHideFlags: 0
@@ -469,6 +513,7 @@ GameObject:
   - component: {fileID: 180649863}
   - component: {fileID: 180649865}
   - component: {fileID: 180649864}
+  - component: {fileID: 180649866}
   m_Layer: 0
   m_Name: ImageTarget_Poster
   m_TagString: Untagged
@@ -485,13 +530,12 @@ Transform:
   m_GameObject: {fileID: 180649862}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.45, y: 0, z: 0.49497473}
+  m_LocalPosition: {x: -0.45, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 250945127}
-  - {fileID: 1780801370}
-  m_Father: {fileID: 149753259}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &180649864
 MonoBehaviour:
@@ -506,11 +550,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARCardInfo
   foodTitle: Simulasi Piring Isi Piringku
-  description: 'Panduan porsi sekali makan seimbang Kemenkes RI: 1/3 Makanan Pokok,
-    1/3 Sayuran, 1/6 Lauk Berprotein, dan 1/6 Buah-buahan untuk mencegah stunting.'
+  description: 'Panduan porsi sekali makan seimbang Kemenkes RI: 1/3 Makanan Pokok, 1/3 Sayuran, 1/6 Lauk Berprotein, dan 1/6 Buah-buahan untuk mencegah stunting.'
   foodExamples: Nasi Putih, Bayam, Wortel, Ikan Kembung, Telur, Pisang, Pepaya
   isStuntingKey: 1
-  narrationClip: {fileID: 0}
+  narrationClip: {fileID: 8300000, guid: 27e936d457b98854786a4df17670ce91, type: 3}
   cardData: {fileID: 11400000, guid: 5469f2a805d971144ac1605719b3a9df, type: 2}
   model3DContainer: {fileID: 250945128}
   infoManager: {fileID: 1305078014}
@@ -530,18 +573,62 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 
+  mTrackableName: Marker_Poster
   mInitializedInEditor: 1
   mDataSetPath: 
-  mAspectRatio: 1
+  mAspectRatio: 1.5010331
   mImageTargetType: 3
-  mWidth: 0.2
-  mHeight: 0.2
-  mRuntimeTexture: {fileID: 0}
+  mWidth: 0.20000002
+  mHeight: 0.30020663
+  mRuntimeTexture: {fileID: 2800000, guid: b21b4e1cd52c18f40bd5e7201a361a55, type: 3}
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 0}
+--- !u!114 &180649866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180649862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886328de6a5c14cbb85854fdf1a5085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VuforiaScripts::DefaultObserverEventHandler
+  StatusFilter: 2
+  UsePoseSmoothing: 0
+  AnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 3.3333333
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 3.3333333
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  OnTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &205121740
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -679,6 +766,18 @@ PrefabInstance:
     - target: {fileID: 3731655564060594491, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
       propertyPath: m_Name
       value: Model3D_PiringSehat
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 4530147904073122675, guid: 70b02769ae7a581458e7e98d0ce493df, type: 3}
       propertyPath: m_LocalPosition.x
@@ -842,7 +941,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -987,7 +1086,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1020,6 +1119,7 @@ GameObject:
   - component: {fileID: 425427664}
   - component: {fileID: 425427666}
   - component: {fileID: 425427665}
+  - component: {fileID: 425427667}
   m_Layer: 0
   m_Name: ImageTarget_Protein
   m_TagString: Untagged
@@ -1036,13 +1136,12 @@ Transform:
   m_GameObject: {fileID: 425427663}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.30000004, y: 0, z: 0}
+  m_LocalPosition: {x: 0.15, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1935880705}
-  - {fileID: 1404195934}
-  m_Father: {fileID: 1780801370}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &425427665
 MonoBehaviour:
@@ -1057,11 +1156,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARCardInfo
   foodTitle: Kelompok Protein (1/6 Piring)
-  description: Protein hewani mengandung asam amino esensial lengkap yang sangat
-    krusial mendukung pertumbuhan tinggi badan dan mencegah stunting.
+  description: Protein hewani mengandung asam amino esensial lengkap yang sangat krusial mendukung pertumbuhan tinggi badan dan mencegah stunting.
   foodExamples: Ikan Kembung, Telur Ayam, Daging Ayam, Tempe, Tahu
   isStuntingKey: 1
-  narrationClip: {fileID: 0}
+  narrationClip: {fileID: 8300000, guid: 22fb4ee0de5e9b148910ee5981692636, type: 3}
   cardData: {fileID: 11400000, guid: 400ba75b3b75e5d489faccb07faea976, type: 2}
   model3DContainer: {fileID: 1935880706}
   infoManager: {fileID: 1305078014}
@@ -1081,18 +1179,62 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 
+  mTrackableName: Marker_Protein
   mInitializedInEditor: 1
   mDataSetPath: 
-  mAspectRatio: 1
+  mAspectRatio: 1.5010331
   mImageTargetType: 3
-  mWidth: 0.2
-  mHeight: 0.2
-  mRuntimeTexture: {fileID: 0}
+  mWidth: 0.20000002
+  mHeight: 0.30020663
+  mRuntimeTexture: {fileID: 2800000, guid: dd619a473ebc7064d872e46a7a34de25, type: 3}
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 0}
+--- !u!114 &425427667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 425427663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886328de6a5c14cbb85854fdf1a5085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VuforiaScripts::DefaultObserverEventHandler
+  StatusFilter: 2
+  UsePoseSmoothing: 0
+  AnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 3.3333333
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 3.3333333
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  OnTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &462510404
 GameObject:
   m_ObjectHideFlags: 0
@@ -1329,7 +1471,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1466,7 +1608,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1716,7 +1858,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1861,7 +2003,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1998,7 +2140,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2248,9 +2390,9 @@ MonoBehaviour:
   narrationSource: {fileID: 933210013}
   sfxSource: {fileID: 933210012}
   clickSfx: {fileID: 8300000, guid: 32e4f070d2c915b40942831757d05115, type: 3}
-  dropSfx: {fileID: 0}
-  successSfx: {fileID: 0}
-  warningSfx: {fileID: 0}
+  dropSfx: {fileID: 8300000, guid: 78a2d7224e5386a4a9621ee953171b1f, type: 3}
+  successSfx: {fileID: 8300000, guid: 9071f3ab7594ac549899ff85a6a21cac, type: 3}
+  warningSfx: {fileID: 8300000, guid: 02dca5f8ff7a4ef4589ff23e6842bbb1, type: 3}
 --- !u!4 &933210015
 Transform:
   m_ObjectHideFlags: 0
@@ -2494,7 +2636,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2752,7 +2894,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3318,6 +3460,7 @@ GameObject:
   - component: {fileID: 1404195934}
   - component: {fileID: 1404195936}
   - component: {fileID: 1404195935}
+  - component: {fileID: 1404195937}
   m_Layer: 0
   m_Name: ImageTarget_SayurBuah
   m_TagString: Untagged
@@ -3334,12 +3477,12 @@ Transform:
   m_GameObject: {fileID: 1404195933}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.29999998, y: 0, z: 0}
+  m_LocalPosition: {x: 0.45, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 205121741}
-  m_Father: {fileID: 425427664}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1404195935
 MonoBehaviour:
@@ -3354,11 +3497,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARCardInfo
   foodTitle: Kelompok Sayur (1/3) & Buah (1/6 Piring)
-  description: Sumber vitamin, mineral, zat besi, kalsium, dan serat yang memperkuat
-    daya tahan tubuh serta membantu penyerapan zat besi.
+  description: Sumber vitamin, mineral, zat besi, kalsium, dan serat yang memperkuat daya tahan tubuh serta membantu penyerapan zat besi.
   foodExamples: Bayam, Wortel, Brokoli, Pisang, Pepaya, Jeruk, Apel, Alpukat
   isStuntingKey: 0
-  narrationClip: {fileID: 0}
+  narrationClip: {fileID: 8300000, guid: 13c8f83de96d1d0418e3d1eb7a1f18b0, type: 3}
   cardData: {fileID: 11400000, guid: 3e1ce51734f4561489c2a0386fdef99e, type: 2}
   model3DContainer: {fileID: 205121742}
   infoManager: {fileID: 1305078014}
@@ -3378,18 +3520,62 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 
+  mTrackableName: Marker_SayurBuah
   mInitializedInEditor: 1
   mDataSetPath: 
-  mAspectRatio: 1
+  mAspectRatio: 1.5010331
   mImageTargetType: 3
-  mWidth: 0.2
-  mHeight: 0.2
-  mRuntimeTexture: {fileID: 0}
+  mWidth: 0.20000002
+  mHeight: 0.30020663
+  mRuntimeTexture: {fileID: 2800000, guid: 9ac3b45d762f4d847a2e2dddd408ee49, type: 3}
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 0}
+--- !u!114 &1404195937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404195933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886328de6a5c14cbb85854fdf1a5085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VuforiaScripts::DefaultObserverEventHandler
+  StatusFilter: 2
+  UsePoseSmoothing: 0
+  AnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 3.3333333
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 3.3333333
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  OnTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1431507474
 GameObject:
   m_ObjectHideFlags: 0
@@ -3701,6 +3887,7 @@ GameObject:
   - component: {fileID: 1780801370}
   - component: {fileID: 1780801372}
   - component: {fileID: 1780801371}
+  - component: {fileID: 1780801373}
   m_Layer: 0
   m_Name: ImageTarget_Karbohidrat
   m_TagString: Untagged
@@ -3717,13 +3904,12 @@ Transform:
   m_GameObject: {fileID: 1780801369}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.29999998, y: 0, z: 0}
+  m_LocalPosition: {x: -0.15, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1544312160}
-  - {fileID: 425427664}
-  m_Father: {fileID: 180649863}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1780801371
 MonoBehaviour:
@@ -3738,11 +3924,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ARCardInfo
   foodTitle: Kelompok Karbohidrat (1/3 Piring)
-  description: Sumber energi utama bagi ibu hamil dan aktivitas tumbuh kembang balita.
-    Pilih variasi pangan lokal sesuai porsi 1/3 piring.
+  description: Sumber energi utama bagi ibu hamil dan aktivitas tumbuh kembang balita. Pilih variasi pangan lokal sesuai porsi 1/3 piring.
   foodExamples: Nasi Putih, Jagung, Kentang, Ubi Jalar, Roti Gandum
   isStuntingKey: 0
-  narrationClip: {fileID: 0}
+  narrationClip: {fileID: 8300000, guid: aa80d703530286f428f6ce4e730a4d57, type: 3}
   cardData: {fileID: 11400000, guid: 69cd1f0059339634c915cea880c490c3, type: 2}
   model3DContainer: {fileID: 1544312161}
   infoManager: {fileID: 1305078014}
@@ -3762,18 +3947,62 @@ MonoBehaviour:
   PreviewVisible: 1
   RuntimeOcclusion: 0
   RuntimeCollider: 0
-  mTrackableName: 
+  mTrackableName: Marker_Karbohidrat
   mInitializedInEditor: 1
   mDataSetPath: 
-  mAspectRatio: 1
+  mAspectRatio: 1.5353749
   mImageTargetType: 3
-  mWidth: 0.2
-  mHeight: 0.2
-  mRuntimeTexture: {fileID: 0}
+  mWidth: 0.20000002
+  mHeight: 0.307075
+  mRuntimeTexture: {fileID: 2800000, guid: 3744e60805fb0bc419ea64c9d92e4aeb, type: 3}
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
   mPreview: {fileID: 0}
+--- !u!114 &1780801373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1780801369}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886328de6a5c14cbb85854fdf1a5085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VuforiaScripts::DefaultObserverEventHandler
+  StatusFilter: 2
+  UsePoseSmoothing: 0
+  AnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 3.3333333
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 3.3333333
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  OnTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1835118578
 GameObject:
   m_ObjectHideFlags: 0
@@ -3957,7 +4186,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4079,3 +4308,7 @@ SceneRoots:
   - {fileID: 933210015}
   - {fileID: 1466010813}
   - {fileID: 1305078018}
+  - {fileID: 180649863}
+  - {fileID: 1780801370}
+  - {fileID: 425427664}
+  - {fileID: 1404195934}

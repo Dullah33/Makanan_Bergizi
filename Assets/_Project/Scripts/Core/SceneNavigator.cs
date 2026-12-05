@@ -17,7 +17,7 @@ public class SceneNavigator : MonoBehaviour
         {
             if (instance == null)
             {
-                instance = FindFirstObjectByType<SceneNavigator>();
+                instance = FindAnyObjectByType<SceneNavigator>();
                 if (instance == null)
                 {
                     GameObject go = new GameObject(nameof(SceneNavigator));

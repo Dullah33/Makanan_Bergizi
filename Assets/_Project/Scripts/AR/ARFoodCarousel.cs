@@ -22,12 +22,25 @@ public class ARFoodCarousel : MonoBehaviour
     [SerializeField] private ARInfoManager infoManager;
 
     private int currentIndex = 0;
+    private bool initialized;
 
     public int ItemCount => items.Count;
     public int CurrentIndex => currentIndex;
 
+    private void Awake()
+    {
+        EnsureInitialized();
+    }
+
     private void Start()
     {
+        EnsureInitialized();
+    }
+
+    private void EnsureInitialized()
+    {
+        if (initialized) return;
+        initialized = true;
         ApplyActiveSlide(notifyManager: false);
     }
 
@@ -62,7 +75,16 @@ public class ARFoodCarousel : MonoBehaviour
         for (int i = 0; i < items.Count; i++)
         {
             if (items[i].modelObject != null)
-                items[i].modelObject.SetActive(i == currentIndex);
+            {
+                bool isActive = i == currentIndex;
+                items[i].modelObject.SetActive(isActive);
+                if (isActive)
+                {
+                    Renderer[] renderers = items[i].modelObject.GetComponentsInChildren<Renderer>(true);
+                    for (int r = 0; r < renderers.Length; r++)
+                        renderers[r].enabled = true;
+                }
+            }
         }
 
         if (notifyManager && infoManager != null && items.Count > 0)

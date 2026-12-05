@@ -13,9 +13,8 @@ MonoBehaviour:
   m_Name: ARCard_Poster
   m_EditorClassIdentifier: Assembly-CSharp::ARCardData
   cardTitle: Simulasi Piring Isi Piringku
-  description: 'Panduan porsi sekali makan seimbang Kemenkes RI: 1/3 Makanan Pokok,
-    1/3 Sayuran, 1/6 Lauk Berprotein, dan 1/6 Buah-buahan untuk mencegah stunting.'
+  description: 'Panduan porsi sekali makan seimbang Kemenkes RI: 1/3 Makanan Pokok, 1/3 Sayuran, 1/6 Lauk Berprotein, dan 1/6 Buah-buahan untuk mencegah stunting.'
   foodExamples: Nasi Putih, Bayam, Wortel, Ikan Kembung, Telur, Pisang, Pepaya
   isStuntingKey: 1
-  narrationClip: {fileID: 0}
+  narrationClip: {fileID: 8300000, guid: 27e936d457b98854786a4df17670ce91, type: 3}
   slides: []

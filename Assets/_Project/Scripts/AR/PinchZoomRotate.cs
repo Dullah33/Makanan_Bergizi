@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.EnhancedTouch;
 using Touch = UnityEngine.InputSystem.EnhancedTouch.Touch;
@@ -46,6 +47,7 @@ public class PinchZoomRotate : MonoBehaviour
         {
             isPinching = false;
             Touch touch = Touch.activeTouches[0];
+            if (IsTouchOverUI(touch)) return;
             if (touch.phase == UnityEngine.InputSystem.TouchPhase.Moved)
             {
                 float deltaX = touch.delta.x;
@@ -56,6 +58,7 @@ public class PinchZoomRotate : MonoBehaviour
         {
             Touch t0 = Touch.activeTouches[0];
             Touch t1 = Touch.activeTouches[1];
+            if (IsTouchOverUI(t0) || IsTouchOverUI(t1)) return;
             float currentDistance = Vector2.Distance(t0.screenPosition, t1.screenPosition);
 
             if (!isPinching || t0.phase == UnityEngine.InputSystem.TouchPhase.Began || t1.phase == UnityEngine.InputSystem.TouchPhase.Began)
@@ -79,6 +82,9 @@ public class PinchZoomRotate : MonoBehaviour
 
     private void HandleMouseFallback()
     {
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+            return;
+
         Mouse mouse = Mouse.current;
         if (mouse == null) return;
 
@@ -100,6 +106,11 @@ public class PinchZoomRotate : MonoBehaviour
     {
         currentScaleFactor = Mathf.Clamp(currentScaleFactor + delta, minScaleMultiplier, maxScaleMultiplier);
         transform.localScale = initialLocalScale * currentScaleFactor;
+    }
+
+    private static bool IsTouchOverUI(Touch touch)
+    {
+        return EventSystem.current != null && EventSystem.current.IsPointerOverGameObject(touch.touchId);
     }
 
     public void ResetTransform()

@@ -33,17 +33,34 @@ public class ARCardInfo : MonoBehaviour
         if (foodCarousel == null)
             foodCarousel = GetComponentInChildren<ARFoodCarousel>(true);
 
-        if (cardData != null && string.IsNullOrEmpty(foodTitle))
+        if (cardData != null)
         {
-            foodTitle = cardData.cardTitle;
-            description = cardData.description;
-            foodExamples = cardData.foodExamples;
-            isStuntingKey = cardData.isStuntingKey;
-            if (narrationClip == null) narrationClip = cardData.narrationClip;
+            if (string.IsNullOrEmpty(foodTitle))
+            {
+                foodTitle = cardData.cardTitle;
+                description = cardData.description;
+                foodExamples = cardData.foodExamples;
+                isStuntingKey = cardData.isStuntingKey;
+            }
+
+            if (narrationClip == null)
+                narrationClip = cardData.narrationClip;
         }
 
         if (model3DContainer != null)
             model3DContainer.SetActive(false);
+    }
+
+    private void Start()
+    {
+        if (observerBehaviour != null)
+        {
+            TargetStatus currentStatus = observerBehaviour.TargetStatus;
+            bool alreadyTracked = currentStatus.Status == Status.TRACKED ||
+                                  currentStatus.Status == Status.EXTENDED_TRACKED;
+            if (alreadyTracked)
+                OnTargetStatusChanged(observerBehaviour, currentStatus);
+        }
     }
 
     private void OnEnable()
@@ -68,7 +85,12 @@ public class ARCardInfo : MonoBehaviour
         if (tracked)
         {
             if (model3DContainer != null)
+            {
                 model3DContainer.SetActive(true);
+                Renderer[] renderers = model3DContainer.GetComponentsInChildren<Renderer>(false);
+                for (int i = 0; i < renderers.Length; i++)
+                    renderers[i].enabled = true;
+            }
 
             if (infoManager != null)
                 infoManager.ShowCardInfo(this);
