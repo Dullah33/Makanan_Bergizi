@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b9317e1ad6c0554385d73c64750517d, type: 3}
+  m_Name: Food_15_Kubis
+  m_EditorClassIdentifier: Assembly-CSharp::FoodData
+  foodName: Kubis / Kol
+  servingDescription: 1 mangkuk kecil (70 g)
+  foodCategory: 2
+  calories: 17
+  protein: 0.9
+  iron: 0.3
+  calcium: 28
+  fat: 0.1
+  carbohydrate: 4
+  foodIcon: {fileID: 21300000, guid: 2bedba37bd19b4445addab975b9257ac, type: 3}
+  foodPrefab: {fileID: 6821998941787136496, guid: fecfbfeb79804b04f8ab3fcd8ef2386e, type: 3}

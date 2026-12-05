@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09679a074d5475a408f36613fb6022ce, type: 3}
+  m_Name: Profile_Balita_24_59
+  m_EditorClassIdentifier: Assembly-CSharp::TargetProfileData
+  mainCategory: 1
+  profileName: "Balita 24\u201359 Bulan"
+  subCategoryLabel: "24\u201359 Bulan"
+  ageOrTrimesterDescription: Menu keluarga seimbang sesuai porsi Isi Piringku anak
+  minCalories: 350
+  maxCalories: 450
+  minProtein: 12
+  maxProtein: 28
+  minIron: 4
+  maxIron: 12
+  minCalcium: 150
+  maxCalcium: 400
+  minCarbohydrate: 50
+  maxCarbohydrate: 70
+  minFat: 10
+  maxFat: 18
+  textureOrSafetyNote: Biasakan komposisi Isi Piringku beragam tiap makan; konsultasikan
+    ke tenaga kesehatan bila ada indikasi stunting.

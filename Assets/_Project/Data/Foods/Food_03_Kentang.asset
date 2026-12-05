@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b9317e1ad6c0554385d73c64750517d, type: 3}
+  m_Name: Food_03_Kentang
+  m_EditorClassIdentifier: Assembly-CSharp::FoodData
+  foodName: Kentang Rebus
+  servingDescription: 1 buah sedang (100 g)
+  foodCategory: 0
+  calories: 87
+  protein: 1.9
+  iron: 0.3
+  calcium: 5
+  fat: 0.1
+  carbohydrate: 20
+  foodIcon: {fileID: 21300000, guid: 3fe2a62e2bfc6084e8bd7820023a8aef, type: 3}
+  foodPrefab: {fileID: 6351678727831972608, guid: 3f479fe9e640f744bb4bdcc36c212afe, type: 3}

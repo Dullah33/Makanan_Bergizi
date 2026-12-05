@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4919230456258762949
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1952850228621247657}
+  - component: {fileID: 5825107491232389769}
+  - component: {fileID: 6720874636244297490}
+  m_Layer: 0
+  m_Name: PF_AR_Carousel_SayurBuah
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1952850228621247657
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4919230456258762949}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5825107491232389769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4919230456258762949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed2e34ac119ec934cbb1bdded267a719, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PinchZoomRotate
+  rotationSpeed: 0.35
+  pinchZoomSpeed: 0.004
+  mouseWheelZoomSpeed: 0.12
+  minScaleMultiplier: 0.5
+  maxScaleMultiplier: 2
+--- !u!114 &6720874636244297490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4919230456258762949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d630ccdfd2df5414984a8946adbf47bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARFoodCarousel
+  items:
+  - itemTitle: Bayam Rebus (Sayuran)
+    itemDescription: Sayuran hijau tinggi zat besi (2.8 mg) dan kalsium (95 mg) untuk
+      mencegah anemia pada ibu hamil dan anak.
+    itemNutritionInfo: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 Fe 2.8 mg \u2022
+      Ca 95 mg"
+    isStuntingKey: 1
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Wortel Rebus (Sayuran)
+    itemDescription: Kaya vitamin A (beta-karoten) untuk menjaga kesehatan mata,
+      kulit, dan imunitas balita.
+    itemNutritionInfo: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 28 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Brokoli Rebus (Sayuran)
+    itemDescription: Mengandung vitamin C, folat, dan kalsium yang sangat baik untuk
+      ibu hamil dan balita.
+    itemNutritionInfo: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 27 kkal \u2022
+      Ca 35 mg"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Pisang (Buah-buahan)
+    itemDescription: Tekstur lembut ideal untuk MPASI serta sumber energi cepat,
+      kalium, dan vitamin B6.
+    itemNutritionInfo: "Takaran Saji: 1 buah sedang (100 g) \u2022 89 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Pepaya Potong (Buah-buahan)
+    itemDescription: Kaya vitamin C dan serat alami yang menjaga kesehatan pencernaan
+      serta meningkatkan serapan zat besi.
+    itemNutritionInfo: "Takaran Saji: 1 potong sedang (100 g) \u2022 43 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Jeruk Manis (Buah-buahan)
+    itemDescription: Vitamin C tinggi membantu penyerapan zat besi dari lauk dan
+      sayuran, plus mengandung kalsium (40 mg).
+    itemNutritionInfo: "Takaran Saji: 1 buah sedang (100 g) \u2022 47 kkal \u2022
+      Ca 40 mg"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Apel Merah (Buah-buahan)
+    itemDescription: Sumber serat larut dan antioksidan alami untuk menjaga kesehatan
+      pencernaan.
+    itemNutritionInfo: "Takaran Saji: 1 buah sedang (100 g) \u2022 52 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Alpukat (Buah-buahan)
+    itemDescription: Kaya lemak sehat tak jenuh tunggal dan folat yang sangat bermanfaat
+      untuk perkembangan otak janin dan balita.
+    itemNutritionInfo: "Takaran Saji: 1/2 buah sedang (100 g) \u2022 160 kkal \u2022
+      Lemak 14.7 g"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  infoManager: {fileID: 0}

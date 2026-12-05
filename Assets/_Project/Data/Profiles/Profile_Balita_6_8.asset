@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09679a074d5475a408f36613fb6022ce, type: 3}
+  m_Name: Profile_Balita_6_8
+  m_EditorClassIdentifier: Assembly-CSharp::TargetProfileData
+  mainCategory: 1
+  profileName: "Balita 6\u20138 Bulan"
+  subCategoryLabel: "6\u20138 Bulan"
+  ageOrTrimesterDescription: "ASI + MPASI lumat (2\u20133x makan utama/hari)"
+  minCalories: 100
+  maxCalories: 150
+  minProtein: 5
+  maxProtein: 12
+  minIron: 2.5
+  maxIron: 8
+  minCalcium: 60
+  maxCalcium: 200
+  minCarbohydrate: 15
+  maxCarbohydrate: 25
+  minFat: 3
+  maxFat: 7
+  textureOrSafetyNote: Tekstur MPASI harus disaring/lumat halus, tanpa tambahan gula
+    dan garam berlebih.

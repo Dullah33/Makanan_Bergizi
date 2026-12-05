@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae7a9ecae9bc504680f6ba25548b6c8, type: 3}
+  m_Name: ARCard_Karbohidrat
+  m_EditorClassIdentifier: Assembly-CSharp::ARCardData
+  cardTitle: Kelompok Karbohidrat (1/3 Piring)
+  description: Sumber energi utama bagi ibu hamil dan aktivitas tumbuh kembang balita.
+    Pilih variasi pangan lokal sesuai porsi 1/3 piring.
+  foodExamples: Nasi Putih, Jagung, Kentang, Ubi Jalar, Roti Gandum
+  isStuntingKey: 0
+  narrationClip: {fileID: 0}
+  slides:
+  - slideTitle: Nasi Putih (Karbohidrat)
+    slideDescription: Sumber energi cepat paling umum. 1 centong (100 g) memberi
+      130 kkal dan 28 g karbohidrat.
+    foodExamples: "Takaran Saji: 1 centong (100 g) \u2022 130 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: ec6af02abb72914458dbc4ee3efd7d22, type: 2}
+  - slideTitle: Jagung Rebus (Karbohidrat)
+    slideDescription: Kaya karbohidrat kompleks dan serat pangan. Cocok sebagai variasi
+      makanan pokok keluarga.
+    foodExamples: "Takaran Saji: 1 buah sedang (100 g) \u2022 96 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 78005ca310c2e644c95122bfb622af18, type: 2}
+  - slideTitle: Kentang Rebus (Karbohidrat)
+    slideDescription: Sumber energi bertekstur lembut, sangat mudah diolah menjadi
+      MPASI lumat untuk balita.
+    foodExamples: "Takaran Saji: 1 buah sedang (100 g) \u2022 87 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 07948588373e4c741a23311807532b0f, type: 2}
+  - slideTitle: Ubi Jalar Rebus (Karbohidrat)
+    slideDescription: Mengandung energi, serat, kalsium, dan beta-karoten alami untuk
+      kesehatan mata dan imunitas.
+    foodExamples: "Takaran Saji: 1 potong sedang (100 g) \u2022 86 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 4ad91c51d0713c64fa2b4985daf6001f, type: 2}
+  - slideTitle: Roti Gandum (Karbohidrat)
+    slideDescription: Memberikan energi berkelanjutan, protein nabati tambahan, dan
+      zat besi.
+    foodExamples: "Takaran Saji: 2 lembar (60 g) \u2022 150 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 79acbf3614b70d94e871c6a3315dd883, type: 2}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/01_MainMenu.unity
+    guid: 2f6ae74777c84414e8978c546de414da
+  - enabled: 1
+    path: Assets/_Project/Scenes/02_ARScan.unity
+    guid: 0b1ec48ba78d4be4a89eba2712ac66b2
+  - enabled: 1
+    path: Assets/_Project/Scenes/03_QuizSusunPiring.unity
+    guid: 6a384b1775704a74483f158457f6dc63
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

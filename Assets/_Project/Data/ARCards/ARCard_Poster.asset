@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae7a9ecae9bc504680f6ba25548b6c8, type: 3}
+  m_Name: ARCard_Poster
+  m_EditorClassIdentifier: Assembly-CSharp::ARCardData
+  cardTitle: Simulasi Piring Isi Piringku
+  description: 'Panduan porsi sekali makan seimbang Kemenkes RI: 1/3 Makanan Pokok,
+    1/3 Sayuran, 1/6 Lauk Berprotein, dan 1/6 Buah-buahan untuk mencegah stunting.'
+  foodExamples: Nasi Putih, Bayam, Wortel, Ikan Kembung, Telur, Pisang, Pepaya
+  isStuntingKey: 1
+  narrationClip: {fileID: 0}
+  slides: []

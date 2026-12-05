@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae7a9ecae9bc504680f6ba25548b6c8, type: 3}
+  m_Name: ARCard_SayurBuah
+  m_EditorClassIdentifier: Assembly-CSharp::ARCardData
+  cardTitle: Kelompok Sayur (1/3) & Buah (1/6 Piring)
+  description: Sumber vitamin, mineral, zat besi, kalsium, dan serat yang memperkuat
+    daya tahan tubuh serta membantu penyerapan zat besi.
+  foodExamples: Bayam, Wortel, Brokoli, Pisang, Pepaya, Jeruk, Apel, Alpukat
+  isStuntingKey: 0
+  narrationClip: {fileID: 0}
+  slides:
+  - slideTitle: Bayam Rebus (Sayuran)
+    slideDescription: Sayuran hijau tinggi zat besi (2.8 mg) dan kalsium (95 mg)
+      untuk mencegah anemia pada ibu hamil dan anak.
+    foodExamples: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 Fe 2.8 mg \u2022 Ca
+      95 mg"
+    isStuntingKey: 1
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 770e0aa6f476ced45a0efe075eb1fae8, type: 2}
+  - slideTitle: Wortel Rebus (Sayuran)
+    slideDescription: Kaya vitamin A (beta-karoten) untuk menjaga kesehatan mata,
+      kulit, dan imunitas balita.
+    foodExamples: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 28 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 6f8fc38fb58c27446a61dae897462d8a, type: 2}
+  - slideTitle: Brokoli Rebus (Sayuran)
+    slideDescription: Mengandung vitamin C, folat, dan kalsium yang sangat baik untuk
+      ibu hamil dan balita.
+    foodExamples: "Takaran Saji: 1 mangkuk kecil (80 g) \u2022 27 kkal \u2022 Ca
+      35 mg"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 533e4b2f81352d24f913a65d2fb61e03, type: 2}
+  - slideTitle: Pisang (Buah-buahan)
+    slideDescription: Tekstur lembut ideal untuk MPASI serta sumber energi cepat,
+      kalium, dan vitamin B6.
+    foodExamples: "Takaran Saji: 1 buah sedang (100 g) \u2022 89 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 04840d0b968e7f249b03b5df3ee67ff9, type: 2}
+  - slideTitle: Pepaya Potong (Buah-buahan)
+    slideDescription: Kaya vitamin C dan serat alami yang menjaga kesehatan pencernaan
+      serta meningkatkan serapan zat besi.
+    foodExamples: "Takaran Saji: 1 potong sedang (100 g) \u2022 43 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: d7a4b36ac906db84ab106bba35cc52ad, type: 2}
+  - slideTitle: Jeruk Manis (Buah-buahan)
+    slideDescription: Vitamin C tinggi membantu penyerapan zat besi dari lauk dan
+      sayuran, plus mengandung kalsium (40 mg).
+    foodExamples: "Takaran Saji: 1 buah sedang (100 g) \u2022 47 kkal \u2022 Ca 40
+      mg"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 3b7f661ba4f590444a0c9c5cd21b456c, type: 2}
+  - slideTitle: Apel Merah (Buah-buahan)
+    slideDescription: Sumber serat larut dan antioksidan alami untuk menjaga kesehatan
+      pencernaan.
+    foodExamples: "Takaran Saji: 1 buah sedang (100 g) \u2022 52 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 92bb0ce9f3545b340ac39c157227b9a4, type: 2}
+  - slideTitle: Alpukat (Buah-buahan)
+    slideDescription: Kaya lemak sehat tak jenuh tunggal dan folat yang sangat bermanfaat
+      untuk perkembangan otak janin dan balita.
+    foodExamples: "Takaran Saji: 1/2 buah sedang (100 g) \u2022 160 kkal \u2022 Lemak
+      14.7 g"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: a5dc3f55f5953de48b1f8f3dc6dbeaff, type: 2}

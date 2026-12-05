@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b9317e1ad6c0554385d73c64750517d, type: 3}
+  m_Name: Food_08_IkanKembung
+  m_EditorClassIdentifier: Assembly-CSharp::FoodData
+  foodName: Ikan Kembung
+  servingDescription: 1 ekor sedang (75 g)
+  foodCategory: 1
+  calories: 125
+  protein: 16
+  iron: 1.2
+  calcium: 35
+  fat: 6
+  carbohydrate: 0
+  foodIcon: {fileID: 21300000, guid: 41efce00d833fba46b2d6a341013ee01, type: 3}
+  foodPrefab: {fileID: 3042930946909120555, guid: c70b1fffb08532c4a8ea53fe6e32c128, type: 3}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09679a074d5475a408f36613fb6022ce, type: 3}
+  m_Name: Profile_Bumil_T2
+  m_EditorClassIdentifier: Assembly-CSharp::TargetProfileData
+  mainCategory: 0
+  profileName: Ibu Hamil - Trimester 2
+  subCategoryLabel: Trimester 2
+  ageOrTrimesterDescription: "Usia kehamilan 13\u201327 minggu (+300 kkal/hari AKG)"
+  minCalories: 650
+  maxCalories: 750
+  minProtein: 25
+  maxProtein: 40
+  minIron: 9
+  maxIron: 20
+  minCalcium: 300
+  maxCalcium: 600
+  minCarbohydrate: 90
+  maxCarbohydrate: 115
+  minFat: 18
+  maxFat: 28
+  textureOrSafetyNote: Prioritaskan protein hewani, zat besi, dan kalsium untuk pertumbuhan
+    janin dan pencegahan anemia.

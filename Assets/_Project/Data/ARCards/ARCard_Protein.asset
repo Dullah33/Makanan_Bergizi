@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae7a9ecae9bc504680f6ba25548b6c8, type: 3}
+  m_Name: ARCard_Protein
+  m_EditorClassIdentifier: Assembly-CSharp::ARCardData
+  cardTitle: Kelompok Protein (1/6 Piring)
+  description: Protein hewani mengandung asam amino esensial lengkap yang sangat
+    krusial mendukung pertumbuhan tinggi badan dan mencegah stunting.
+  foodExamples: Ikan Kembung, Telur Ayam, Daging Ayam, Tempe, Tahu
+  isStuntingKey: 1
+  narrationClip: {fileID: 0}
+  slides:
+  - slideTitle: Ikan Kembung (Protein Hewani)
+    slideDescription: Kaya protein tinggi (16 g), omega-3, zat besi, dan kalsium
+      untuk perkembangan otak dan tulang anak.
+    foodExamples: "Takaran Saji: 1 ekor sedang (75 g) \u2022 125 kkal \u2022 16 g
+      Protein"
+    isStuntingKey: 1
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 5ebdd3d6402c7a745bacb43e0ae748ed, type: 2}
+  - slideTitle: Telur Ayam Rebus (Protein Hewani)
+    slideDescription: Sumber protein hewani ekonomis dan padat gizi. Direkomendasikan
+      minimal 1 butir per hari untuk balita.
+    foodExamples: "Takaran Saji: 1 butir (55 g) \u2022 78 kkal \u2022 6.3 g Protein"
+    isStuntingKey: 1
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 670e3e543c6552847be6300f1b3230bc, type: 2}
+  - slideTitle: Daging Ayam (Protein Hewani)
+    slideDescription: Tinggi protein (16.5 g) dan mudah dicerna untuk membantu pembentukan
+      jaringan otot dan pertumbuhan anak.
+    foodExamples: "Takaran Saji: 1 potong sedang (60 g) \u2022 145 kkal \u2022 16.5
+      g Protein"
+    isStuntingKey: 1
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 81a4ff0584eae894190133a422103553, type: 2}
+  - slideTitle: Tempe (Protein Nabati)
+    slideDescription: Protein nabati fermentasi khas Indonesia dengan kandungan zat
+      besi (1.4 mg) dan kalsium yang tinggi.
+    foodExamples: "Takaran Saji: 2 potong sedang (50 g) \u2022 100 kkal \u2022 9.5
+      g Protein"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: 6f1c5c8514559ba43834a162cb295aa9, type: 2}
+  - slideTitle: Tahu Putih (Protein Nabati)
+    slideDescription: Lembut untuk MPASI serta kaya kalsium (80 mg) yang mendukung
+      pertumbuhan tulang dan gigi.
+    foodExamples: "Takaran Saji: 1 potong besar (60 g) \u2022 48 kkal \u2022 80 mg
+      Kalsium"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    linkedFood: {fileID: 11400000, guid: f7416669a6fd79a4e943d31f810610a6, type: 2}

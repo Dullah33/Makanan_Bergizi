@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &886934035857546504
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 780918117971209389}
+  - component: {fileID: 8665551979391942081}
+  - component: {fileID: 4881465693800308145}
+  m_Layer: 0
+  m_Name: PF_AR_Carousel_Karbohidrat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &780918117971209389
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886934035857546504}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8665551979391942081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886934035857546504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed2e34ac119ec934cbb1bdded267a719, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PinchZoomRotate
+  rotationSpeed: 0.35
+  pinchZoomSpeed: 0.004
+  mouseWheelZoomSpeed: 0.12
+  minScaleMultiplier: 0.5
+  maxScaleMultiplier: 2
+--- !u!114 &4881465693800308145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886934035857546504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d630ccdfd2df5414984a8946adbf47bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ARFoodCarousel
+  items:
+  - itemTitle: Nasi Putih (Karbohidrat)
+    itemDescription: Sumber energi cepat paling umum. 1 centong (100 g) memberi 130
+      kkal dan 28 g karbohidrat.
+    itemNutritionInfo: "Takaran Saji: 1 centong (100 g) \u2022 130 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Jagung Rebus (Karbohidrat)
+    itemDescription: Kaya karbohidrat kompleks dan serat pangan. Cocok sebagai variasi
+      makanan pokok keluarga.
+    itemNutritionInfo: "Takaran Saji: 1 buah sedang (100 g) \u2022 96 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Kentang Rebus (Karbohidrat)
+    itemDescription: Sumber energi bertekstur lembut, sangat mudah diolah menjadi
+      MPASI lumat untuk balita.
+    itemNutritionInfo: "Takaran Saji: 1 buah sedang (100 g) \u2022 87 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Ubi Jalar Rebus (Karbohidrat)
+    itemDescription: Mengandung energi, serat, kalsium, dan beta-karoten alami untuk
+      kesehatan mata dan imunitas.
+    itemNutritionInfo: "Takaran Saji: 1 potong sedang (100 g) \u2022 86 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  - itemTitle: Roti Gandum (Karbohidrat)
+    itemDescription: Memberikan energi berkelanjutan, protein nabati tambahan, dan
+      zat besi.
+    itemNutritionInfo: "Takaran Saji: 2 lembar (60 g) \u2022 150 kkal"
+    isStuntingKey: 0
+    narrationClip: {fileID: 0}
+    modelObject: {fileID: 0}
+  infoManager: {fileID: 0}
